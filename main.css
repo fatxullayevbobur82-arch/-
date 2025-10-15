@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    background-color: white;
+    animation-name: bobur;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: both;
+    animation-direction: alternate;
+}
+
+@keyframes dumaloq{
+    0%{
+        background-color: red;
+    }
+    25%{
+        background-color: blue;
+    }
+    50%{
+        background-color: green;
+    }
+    75%{
+        background-color: yellow;
+    }
+    100%{
+        background-color: brown;
+    }
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+    border: 10px solid white;
+    transform: translate(0px , 0px);
+    border-radius: 0px;
+    animation-name: dumaloq;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    
+}
+
+@keyframes dumaloq{
+    0%{
+        transform: translate(0px , 0px);
+        background-color: aqua;
+    }
+    25%{
+        transform: translate(1740px , 0px);
+        background-color: pink;
+    }
+    50%{
+        transform: translate(1740px , 780px);
+        background-color: black;
+    }
+    75%{
+        transform: translate(0px , 780px);
+        background-color: sandybrown;
+    }
+    100%{
+        transform: translate(0px , 0px);
+        background-color: red;
+    }
+}
+
+.container{
+    max-width: 95%;
+    margin: 0 auto;
+}
+.bb{
+    border: 2px solid black ;
+    height: 970px;
+}
